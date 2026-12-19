@@ -1,0 +1,46 @@
+LCS 100 Tamamlandı
+LCS 250 Tamamlandı
+LCS 500 Tamamlandı
+LCS 1000 Tamamlandı
+LCS 5000 Tamamlandı
+LCS 10000 Tamamlandı
+LCS 50000 Atlandı: O(nm) tablo belleği ve süre; 110 milyon hücre sınırı
+Edit Distance 100 Tamamlandı
+Edit Distance 250 Tamamlandı
+Edit Distance 500 Tamamlandı
+Edit Distance 1000 Tamamlandı
+Edit Distance 5000 Tamamlandı
+Edit Distance 10000 Tamamlandı
+Edit Distance 50000 Atlandı: O(nm) tablo belleği ve süre; 110 milyon hücre sınırı
+Hirschberg 100 Tamamlandı
+Hirschberg 250 Tamamlandı
+Hirschberg 500 Tamamlandı
+Hirschberg 1000 Tamamlandı
+Hirschberg 5000 Tamamlandı
+Hirschberg 10000 Tamamlandı
+Hirschberg 50000 Atlandı: O(nm) süre; 110 milyon hücre iş sınırı
+KMP 100 Tamamlandı
+KMP 1000 Tamamlandı
+KMP 5000 Tamamlandı
+KMP 10000 Tamamlandı
+KMP 50000 Tamamlandı
+Sliding Window 100 Tamamlandı
+Sliding Window 1000 Tamamlandı
+Sliding Window 5000 Tamamlandı
+Sliding Window 10000 Tamamlandı
+Sliding Window 50000 Tamamlandı
+Merge Sort 100 Tamamlandı
+Merge Sort 1000 Tamamlandı
+Merge Sort 5000 Tamamlandı
+Merge Sort 10000 Tamamlandı
+Merge Sort 50000 Tamamlandı
+Quick Sort 100 Tamamlandı
+Quick Sort 1000 Tamamlandı
+Quick Sort 5000 Tamamlandı
+Quick Sort 10000 Tamamlandı
+Quick Sort 50000 Tamamlandı
+Binary Search 100 Tamamlandı
+Binary Search 1000 Tamamlandı
+Binary Search 5000 Tamamlandı
+Binary Search 10000 Tamamlandı
+Binary Search 50000 Tamamlandı

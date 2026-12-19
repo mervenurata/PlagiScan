@@ -1,0 +1,14 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+native/*.dll
+native/*.so
+native/*.dylib
+*.exe
+*.o
+.streamlit/secrets.toml

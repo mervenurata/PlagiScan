@@ -1,0 +1,8 @@
+[data-testid="stSidebar"] {background:linear-gradient(170deg,#111d43,#34246a);}
+[data-testid="stSidebar"] * {color:#f1f4ff!important;}
+[data-testid="stMetric"] {background:#eef2ff;border:1px solid #dbe2ff;border-radius:14px;padding:16px;color:#17264f;}
+.stButton button[kind="primary"] {background:linear-gradient(110deg,#335dd9,#7645d4);border:none;color:white;}
+.match-text {white-space:pre-wrap;overflow-wrap:anywhere;max-height:520px;overflow:auto;background:#f4f7ff;color:#17264f;padding:18px;border:1px solid #dbe2ff;border-radius:12px;line-height:1.8;}
+.match-text mark {background:#d9c5ff;color:#25104b;border-radius:3px;}
+/* Yerel kullanım: dağıtım ve Streamlit ana menüsü görünmesin. */
+[data-testid="stDeployButton"], .stDeployButton, [data-testid="stMainMenu"], #MainMenu, [data-testid="stToolbar"], [data-testid="stHeaderActionElements"] {display:none!important;}
