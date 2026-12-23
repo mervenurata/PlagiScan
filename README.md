@@ -41,5 +41,5 @@ Tam DP deney iş sınırı 110 milyon hücre (10.000 çiftine izin verir; klasik
 ## Sayfalar ve sınırlar
 Ana Sayfa, İki Metin Karşılaştırma, Çoklu Belge Analizi, Eşleşen Metinler, Performans Analizi. Jaccard, algoritma bilgi/görselleştirme sayfaları yok. Deploy ve üç nokta CSS ile gizli, deney koşulları yalnız JSON ve raporda. Yerel Streamlit tarayıcıda açılır. 10 MB dosya, 200 PDF sayfası, 50 MB açılmış DOCX, 1 milyon karakter, 50.000 token, 20 belge, 200 desen ve 5.000 eşleşme çifti sınırları korunur. OCR yok; Türkçe stemming sınırlı; İngilizce Snowball. HTML escape ve özgün ofsetler korunur. Benzerlik kesin intihal kararı değildir.
 
-## Öğrenci çalışması ve doğrulama
-Bu paket eğitim amaçlı referans çözümdür; öğrenciler C algoritmalarını anlayıp kendi kodlarını geliştirmeli, destek kullanımını ders kurallarına göre belgelemelidir. `docs/` içindeki rapor, pseudocode, teknik sorular ve deney sonuçlarını inceleyin. Linux GCC ile derleme ve otomatik testler yapıldı; Windows DLL ve Streamlit tarayıcı testi bu ortamda doğrulanmadı. Kendi makinenizde derleme ve deneyleri tekrarlayın.
+
+
